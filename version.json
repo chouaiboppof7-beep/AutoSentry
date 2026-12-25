@@ -1,6 +1,5 @@
 {
-  "versionCode": 27,
-  "versionName": "7.1",
+  "versionCode": 28,
+  "versionName": "7.2",
   "apk": "https://github.com/chouaiboppof7-beep/AutoSentry/releases/latest/download/AutoSentry.apk",
-  "notes": "Mise à jour automatique, onglet Administratif, tube carburant"
 }
