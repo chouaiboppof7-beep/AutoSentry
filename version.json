@@ -1,10 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "8.2",
+  "versionCode": 41,
+  "versionName": "8.5",
   "apk": "https://github.com/chouaiboppof7-beep/AutoSentry/releases/latest/download/AutoSentry.apk",
   "notes": "• Arabic language\n• Smart fuel alert\n• Trip summary by period\n• Service card based on the log",
-  "notes_fr": "• Langue arabe\n• Alerte panne d'essence\n• Résumé des trajets par période\n• Capacité du réservoir corrigée (45,3 L)\n• Carte Entretien basée sur le carnet",
-  "notes_en": "• Arabic language\n• Smart fuel alert\n• Trip summary by period\n• Tank capacity corrected (45.3 L)\n• Service card based on the log",
-  "notes_ru": "• Арабский язык\n• Умное предупреждение о топливе\n• Сводка поездок за период\n• Исправлен объём бака (45,3 л)\n• Карточка ТО по журналу",
-  "notes_ar": "• اللغة العربية\n• تنبيه ذكي لنفاد الوقود\n• ملخص الرحلات حسب الفترة\n• تصحيح سعة الخزان (45.3 L)\n• بطاقة الصيانة حسب الدفتر"
+  "notes_fr": "• Langue arabe\n• Alerte panne d'essence\n• Résumé des trajets par période\n• Capacité du réservoir corrigée (50 L)\n• Carte Entretien basée sur le carnet",
+  "notes_en": "• Arabic language\n• Smart fuel alert\n• Trip summary by period\n• Tank capacity corrected (50 L)\n• Service card based on the log",
+  "notes_ru": "• Арабский язык\n• Умное предупреждение о топливе\n• Сводка поездок за период\n• Исправлен объём бака (50 л)\n• Карточка ТО по журналу",
+  "notes_ar": "• اللغة العربية\n• تنبيه ذكي لنفاد الوقود\n• ملخص الرحلات حسب الفترة\n• تصحيح سعة الخزان (50 L)\n• بطاقة الصيانة حسب الدفتر"
 }
