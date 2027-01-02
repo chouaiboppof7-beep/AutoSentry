@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "8.5",
+  "versionCode": 86,
+  "versionName": "8.6",
   "apk": "https://github.com/chouaiboppof7-beep/AutoSentry/releases/latest/download/AutoSentry.apk",
   "notes": "• Arabic language\n• Smart fuel alert\n• Trip summary by period\n• Service card based on the log",
   "notes_fr": "• Langue arabe\n• Alerte panne d'essence\n• Résumé des trajets par période\n• Capacité du réservoir corrigée (50 L)\n• Carte Entretien basée sur le carnet",
